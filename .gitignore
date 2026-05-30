@@ -18,8 +18,9 @@ static/bower_components/
 .vagrant
 /iisnode
 
-# istanbul output
+# istanbul/nyc output
 coverage/
+.nyc_output/
 
 npm-debug.log
 *.heapsnapshot
